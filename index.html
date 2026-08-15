@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>STONE — Bộ sưu tập đá</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================================
+     THANH THÔNG BÁO
+================================ -->
+
+<div class="announcement">
+
+    <span>
+        KHÁM PHÁ BỘ SƯU TẬP ĐÁ 2026
+    </span>
+
+    <span>
+        GIÁ THAM KHẢO — LIÊN HỆ ĐỂ ĐƯỢC TƯ VẤN
+    </span>
+
+</div>
+
+
+<!-- ================================
+     HEADER
+================================ -->
+
+<header class="header">
+
+    <div class="header-inner">
+
+
+        <button
+            class="mobile-menu"
+            id="mobile-menu">
+
+            ☰
+
+        </button>
+
+
+        <a
+            href="#"
+            class="logo">
+
+            STONE
+
+        </a>
+
+
+        <nav class="main-nav">
+
+            <a href="#home">
+                TRANG CHỦ
+            </a>
+
+            <a href="#collection">
+                BỘ SƯU TẬP
+            </a>
+
+            <a href="#price">
+                BẢNG GIÁ
+            </a>
+
+            <a href="#about">
+                GIỚI THIỆU
+            </a>
+
+            <a href="#contact">
+                LIÊN HỆ
+            </a>
+
+        </nav>
+
+
+        <div class="header-icons">
+
+            <button
+                id="search-button"
+                aria-label="Tìm kiếm">
+
+                🔍
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================================
+     HERO
+================================ -->
+
+<section
+    id="home"
+    class="hero">
+
+
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-content">
+
+        <p class="hero-small">
+
+            STONE COLLECTION 2026
+
+        </p>
+
+
+        <h1>
+
+            VẺ ĐẸP<br>
+            TỪ TỰ NHIÊN
+
+        </h1>
+
+
+        <p class="hero-description">
+
+            Bộ sưu tập đá dành cho
+            kiến trúc, nội thất và
+            những không gian mang
+            dấu ấn riêng.
+
+        </p>
+
+
+        <a
+            href="#collection"
+            class="hero-button">
+
+            KHÁM PHÁ BỘ SƯU TẬP
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     SEARCH
+================================ -->
+
+<section class="search-section">
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Tìm kiếm tên đá hoặc mã đá...">
+
+        <button id="search-button-main">
+
+            TÌM KIẾM
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     COLLECTION
+================================ -->
+
+<section
+    id="collection"
+    class="collection">
+
+
+    <div class="collection-header">
+
+        <div>
+
+            <p class="section-label">
+                COLLECTION
+            </p>
+
+            <h2>
+                BỘ SƯU TẬP ĐÁ
+            </h2>
+
+        </div>
+
+
+        <div class="sort-area">
+
+            <label for="sort">
+                Sắp xếp:
+            </label>
+
+            <select id="sort">
+
+                <option value="default">
+                    Mặc định
+                </option>
+
+                <option value="low">
+                    Giá tăng dần
+                </option>
+
+                <option value="high">
+                    Giá giảm dần
+                </option>
+
+                <option value="name">
+                    Tên A-Z
+                </option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <div class="collection-layout">
+
+
+        <!-- ================================
+             FILTER
+        ================================= -->
+
+        <aside class="filter">
+
+            <div class="filter-title">
+
+                BỘ LỌC
+
+                <button id="clear-filter">
+                    XÓA
+                </button>
+
+            </div>
+
+
+            <!-- LOẠI -->
+
+            <div class="filter-group">
+
+                <h3>
+                    LOẠI ĐÁ
+                </h3>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="Granite"
+                        class="category-filter">
+
+                    Granite
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="Marble"
+                        class="category-filter">
+
+                    Marble
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="Quartz"
+                        class="category-filter">
+
+                    Quartz
+
+                </label>
+
+            </div>
+
+
+            <!-- MÀU -->
+
+            <div class="filter-group">
+
+                <h3>
+                    MÀU SẮC
+                </h3>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="Trắng"
+                        class="color-filter">
+
+                    Trắng
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="Đen"
+                        class="color-filter">
+
+                    Đen
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="Xám"
+                        class="color-filter">
+
+                    Xám
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="Nâu"
+                        class="color-filter">
+
+                    Nâu
+
+                </label>
+
+            </div>
+
+
+            <!-- GIÁ -->
+
+            <div class="filter-group">
+
+                <h3>
+                    KHOẢNG GIÁ
+                </h3>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="under500"
+                        class="price-filter">
+
+                    Dưới 500.000đ
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="500to1000"
+                        class="price-filter">
+
+                    500.000đ – 1.000.000đ
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        value="over1000"
+                        class="price-filter">
+
+                    Trên 1.000.000đ
+
+                </label>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================================
+             PRODUCT AREA
+        ================================= -->
+
+        <div class="products-area">
+
+
+            <div class="products-count">
+
+                <span id="product-count">
+                    0
+                </span>
+
+                MẪU ĐÁ
+
+            </div>
+
+
+            <div
+                id="product-list"
+                class="product-grid">
+
+            </div>
+
+
+            <div
+                id="no-results"
+                class="no-results">
+
+                Không tìm thấy mẫu đá phù hợp.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     PRICE
+================================ -->
+
+<section
+    id="price"
+    class="price-section">
+
+
+    <div class="price-inner">
+
+        <p class="section-label">
+            PRICE GUIDE
+        </p>
+
+        <h2>
+            BẢNG GIÁ THAM KHẢO
+        </h2>
+
+        <p class="price-description">
+
+            Giá được cập nhật theo từng mẫu đá
+            và chỉ mang tính chất tham khảo.
+            Vui lòng liên hệ để nhận báo giá
+            chính xác theo kích thước và yêu cầu.
+
+        </p>
+
+
+        <div class="price-table">
+
+            <div class="price-row price-head">
+
+                <span>
+                    LOẠI ĐÁ
+                </span>
+
+                <span>
+                    KHOẢNG GIÁ THAM KHẢO
+                </span>
+
+            </div>
+
+
+            <div class="price-row">
+
+                <span>
+                    GRANITE
+                </span>
+
+                <span>
+                    Từ 500.000đ / m²
+                </span>
+
+            </div>
+
+
+            <div class="price-row">
+
+                <span>
+                    MARBLE
+                </span>
+
+                <span>
+                    Từ 800.000đ / m²
+                </span>
+
+            </div>
+
+
+            <div class="price-row">
+
+                <span>
+                    QUARTZ
+                </span>
+
+                <span>
+                    Từ 1.000.000đ / m²
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     ABOUT
+================================ -->
+
+<section
+    id="about"
+    class="about-section">
+
+
+    <div class="about-image">
+
+        <div class="about-image-placeholder">
+
+            STONE
+
+        </div>
+
+    </div>
+
+
+    <div class="about-content">
+
+        <p class="section-label">
+            ABOUT US
+        </p>
+
+        <h2>
+            VẬT LIỆU<br>
+            TẠO NÊN<br>
+            KHÔNG GIAN
+        </h2>
+
+        <p>
+
+            Chúng tôi xây dựng bộ sưu tập
+            đá với mục tiêu giúp kiến trúc sư,
+            nhà thiết kế và khách hàng dễ dàng
+            tìm kiếm vật liệu phù hợp cho
+            từng không gian.
+
+        </p>
+
+        <p>
+
+            Website chỉ nhằm mục đích
+            trưng bày mẫu và cung cấp
+            thông tin giá tham khảo.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     CONTACT
+================================ -->
+
+<section
+    id="contact"
+    class="contact-section">
+
+    <p class="section-label">
+        CONTACT
+    </p>
+
+    <h2>
+        CẦN TƯ VẤN?
+    </h2>
+
+    <p>
+        Liên hệ để nhận thông tin
+        và báo giá chi tiết.
+    </p>
+
+
+    <div class="contact-buttons">
+
+        <a href="tel:0900000000">
+            GỌI NGAY
+        </a>
+
+        <a href="#">
+            ZALO
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================================
+     FOOTER
+================================ -->
+
+<footer>
+
+    <div class="footer-logo">
+        STONE
+    </div>
+
+    <p>
+        SHOWROOM MẪU ĐÁ & BẢNG GIÁ THAM KHẢO
+    </p>
+
+    <p>
+        © 2026 STONE. All rights reserved.
+    </p>
+
+</footer>
+
+
+<!-- ================================
+     JAVASCRIPT
+================================ -->
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+
+
+</body>
+
+</html>
